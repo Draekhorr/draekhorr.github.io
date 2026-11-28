@@ -1,12 +1,12 @@
 {
   "name": "Draekhorr Healstappen",
-  "level": 43,
+  "level": 44,
   "class": "Shaman",
   "race": "Dwarf",
   "guild": "Glorified Paperweight",
   "honorableKills": 0,
   "makgoraKills": 0,
-  "talents": "1 / 25 / 8",
+  "talents": "2 / 25 / 8",
   "professions": [
     {
       "name": "Leatherworking",
@@ -15,7 +15,7 @@
     },
     {
       "name": "Skinning",
-      "skill": 251,
+      "skill": 255,
       "maxSkill": 300
     }
   ],
@@ -26,5 +26,5 @@
   "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/draekhorr-healstappen",
   "source": "Forever Raider.IO public character API",
   "blizzardSource": "Blizzard Forever profile API",
-  "updatedAt": "2026-11-28T07:44:03+00:00"
+  "updatedAt": "2026-11-28T19:58:39+00:00"
 }
