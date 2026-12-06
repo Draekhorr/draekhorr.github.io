@@ -1,6 +1,6 @@
 {
   "accountWideMountCount": null,
-  "achievementPoints": 36985,
+  "achievementPoints": 37005,
   "mounts": [],
   "achievements": [],
   "cuttingEdgeAchievements": [
@@ -96,6 +96,13 @@
       "url": "https://www.wowhead.com/achievement=61492"
     },
     {
+      "name": "Cutting Edge: Ula'tek",
+      "tierId": "63651",
+      "verified": true,
+      "note": "1796584449000",
+      "url": "https://www.wowhead.com/achievement=63651"
+    },
+    {
       "name": "Cutting Edge: Crown of the Cosmos",
       "tierId": "61625",
       "verified": true,
@@ -120,7 +127,7 @@
     },
     {
       "name": "The Venomous Abyss",
-      "note": "7/8 M",
+      "note": "8/8 M",
       "url": "https://raider.io/characters/eu/draenor/Draekhorr?season=season-mn-2",
       "source": "Raider.IO",
       "sourceSlug": "the-venomous-abyss"
@@ -345,7 +352,7 @@
   "wowprogress": {
     "profileUrl": null
   },
-  "updatedAt": "2026-12-06T15:11:01+00:00",
+  "updatedAt": "2026-12-06T23:52:59+00:00",
   "raidSourceUrl": "https://raider.io/characters/eu/draenor/Draekhorr?season=season-mn-2",
   "warcraftLogs": {
     "profileUrl": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr",
@@ -418,8 +425,8 @@
         "encounterId": 3492,
         "journalId": null,
         "iconUrl": "https://assets.rpglogs.com/img/warcraft/bosses/3492-icon.jpg?v=4",
-        "bestPercent": null,
-        "highestHps": 0.0,
+        "bestPercent": 68.25137912491334,
+        "highestHps": 403000.57829019,
         "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
       },
       {
@@ -516,8 +523,8 @@
             "encounterId": 3492,
             "journalId": null,
             "iconUrl": "https://assets.rpglogs.com/img/warcraft/bosses/3492-icon.jpg?v=4",
-            "bestPercent": null,
-            "highestHps": 0.0,
+            "bestPercent": 68.25137912491334,
+            "highestHps": 403000.57829019,
             "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
           },
           {
@@ -539,7 +546,7 @@
             "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
           }
         ],
-        "archivedAt": "2026-12-06T15:10:56+00:00"
+        "archivedAt": "2026-12-06T23:52:52+00:00"
       },
       "wcl-zone-55": {
         "name": "Mythic+ Season 2",
@@ -2832,7 +2839,7 @@
     "specialization": "Restoration",
     "portraitUrl": "https://render.worldofwarcraft.com/eu/character/draenor/170/179339690-avatar.jpg",
     "lifetimeStatistics": {
-      "totalDeaths": 39624,
+      "totalDeaths": 39630,
       "raidDeaths": 7753,
       "dungeonDeaths": 4386,
       "fallingDeaths": 464
@@ -2854,7 +2861,7 @@
         },
         {
           "name": "The Venomous Abyss",
-          "note": "7/8 M",
+          "note": "8/8 M",
           "url": "https://raider.io/characters/eu/draenor/Draekhorr?season=season-mn-2",
           "source": "Raider.IO",
           "sourceSlug": "the-venomous-abyss"
@@ -4720,11 +4727,11 @@
             {
               "name": "The Venomous Abyss",
               "difficulty": "MYTHIC",
-              "mythicKills": 7,
+              "mythicKills": 8,
               "heroicKills": null,
-              "completedBosses": 7,
+              "completedBosses": 8,
               "totalBosses": 8,
-              "note": "7/8 M",
+              "note": "8/8 M",
               "source": "Blizzard",
               "bosses": [
                 {
@@ -4761,6 +4768,11 @@
                   "name": "The Coiled Altar",
                   "completedCount": 1,
                   "lastKillTimestamp": 1794164350000
+                },
+                {
+                  "name": "Ula'tek",
+                  "completedCount": 1,
+                  "lastKillTimestamp": 1796584449000
                 }
               ]
             },
@@ -6744,11 +6756,11 @@
       {
         "name": "The Venomous Abyss",
         "difficulty": "MYTHIC",
-        "mythicKills": 7,
+        "mythicKills": 8,
         "heroicKills": null,
-        "completedBosses": 7,
+        "completedBosses": 8,
         "totalBosses": 8,
-        "note": "7/8 M",
+        "note": "8/8 M",
         "source": "Blizzard",
         "bosses": [
           {
@@ -6785,6 +6797,11 @@
             "name": "The Coiled Altar",
             "completedCount": 1,
             "lastKillTimestamp": 1794164350000
+          },
+          {
+            "name": "Ula'tek",
+            "completedCount": 1,
+            "lastKillTimestamp": 1796584449000
           }
         ]
       },
@@ -6920,11 +6937,11 @@
       {
         "name": "The Venomous Abyss",
         "difficulty": "MYTHIC",
-        "mythicKills": 7,
+        "mythicKills": 8,
         "heroicKills": null,
-        "completedBosses": 7,
+        "completedBosses": 8,
         "totalBosses": 8,
-        "note": "7/8 M",
+        "note": "8/8 M",
         "source": "Blizzard",
         "bosses": [
           {
@@ -6961,6 +6978,11 @@
             "name": "The Coiled Altar",
             "completedCount": 1,
             "lastKillTimestamp": 1794164350000
+          },
+          {
+            "name": "Ula'tek",
+            "completedCount": 1,
+            "lastKillTimestamp": 1796584449000
           }
         ]
       },
