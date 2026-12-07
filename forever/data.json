@@ -15,7 +15,7 @@
     },
     {
       "name": "Skinning",
-      "skill": 274,
+      "skill": 277,
       "maxSkill": 300
     }
   ],
@@ -26,5 +26,5 @@
   "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/draekhorr-healstappen",
   "source": "Forever Raider.IO public character API",
   "blizzardSource": "Blizzard Forever profile API",
-  "updatedAt": "2026-12-06T20:28:01+00:00"
+  "updatedAt": "2026-12-07T08:02:07+00:00"
 }
