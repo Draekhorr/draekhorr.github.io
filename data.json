@@ -352,7 +352,7 @@
   "wowprogress": {
     "profileUrl": null
   },
-  "updatedAt": "2026-12-09T03:10:43+00:00",
+  "updatedAt": "2026-12-09T19:55:05+00:00",
   "raidSourceUrl": "https://raider.io/characters/eu/draenor/Draekhorr?season=season-mn-2",
   "warcraftLogs": {
     "profileUrl": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr",
@@ -362,8 +362,8 @@
         "encounterId": 3470,
         "journalId": null,
         "iconUrl": "https://assets.rpglogs.com/img/warcraft/bosses/3470-icon.jpg?v=4",
-        "bestPercent": 81.009,
-        "highestHps": 283522.06898012,
+        "bestPercent": 81.00904864785032,
+        "highestHps": 305919.82922036,
         "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
       },
       {
@@ -460,8 +460,8 @@
             "encounterId": 3470,
             "journalId": null,
             "iconUrl": "https://assets.rpglogs.com/img/warcraft/bosses/3470-icon.jpg?v=4",
-            "bestPercent": 81.009,
-            "highestHps": 283522.06898012,
+            "bestPercent": 81.00904864785032,
+            "highestHps": 305919.82922036,
             "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
           },
           {
@@ -546,7 +546,7 @@
             "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
           }
         ],
-        "archivedAt": "2026-12-09T03:10:38+00:00"
+        "archivedAt": "2026-12-09T19:54:59+00:00"
       },
       "wcl-zone-55": {
         "name": "Mythic+ Season 2",
