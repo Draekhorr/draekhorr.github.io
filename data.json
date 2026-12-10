@@ -352,7 +352,7 @@
   "wowprogress": {
     "profileUrl": null
   },
-  "updatedAt": "2026-12-09T19:55:05+00:00",
+  "updatedAt": "2026-12-10T12:49:59+00:00",
   "raidSourceUrl": "https://raider.io/characters/eu/draenor/Draekhorr?season=season-mn-2",
   "warcraftLogs": {
     "profileUrl": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr",
@@ -416,7 +416,7 @@
         "encounterId": 3429,
         "journalId": null,
         "iconUrl": "https://assets.rpglogs.com/img/warcraft/bosses/3429-icon.jpg?v=4",
-        "bestPercent": 27.7838,
+        "bestPercent": 27.783771996425358,
         "highestHps": 345673.75860387,
         "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
       },
@@ -514,7 +514,7 @@
             "encounterId": 3429,
             "journalId": null,
             "iconUrl": "https://assets.rpglogs.com/img/warcraft/bosses/3429-icon.jpg?v=4",
-            "bestPercent": 27.7838,
+            "bestPercent": 27.783771996425358,
             "highestHps": 345673.75860387,
             "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
           },
@@ -546,7 +546,7 @@
             "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
           }
         ],
-        "archivedAt": "2026-12-09T19:54:59+00:00"
+        "archivedAt": "2026-12-10T12:49:53+00:00"
       },
       "wcl-zone-55": {
         "name": "Mythic+ Season 2",
@@ -2839,7 +2839,7 @@
     "specialization": "Restoration",
     "portraitUrl": "https://render.worldofwarcraft.com/eu/character/draenor/170/179339690-avatar.jpg",
     "lifetimeStatistics": {
-      "totalDeaths": 39630,
+      "totalDeaths": 39650,
       "raidDeaths": 7753,
       "dungeonDeaths": 4386,
       "fallingDeaths": 464
@@ -4736,8 +4736,8 @@
               "bosses": [
                 {
                   "name": "Nek'zali the Soulcoiler",
-                  "completedCount": 4,
-                  "lastKillTimestamp": 1791396721000
+                  "completedCount": 5,
+                  "lastKillTimestamp": 1796841452000
                 },
                 {
                   "name": "Entombed Sentinels",
@@ -4766,8 +4766,8 @@
                 },
                 {
                   "name": "The Coiled Altar",
-                  "completedCount": 1,
-                  "lastKillTimestamp": 1794164350000
+                  "completedCount": 2,
+                  "lastKillTimestamp": 1796851477000
                 },
                 {
                   "name": "Ula'tek",
@@ -6765,8 +6765,8 @@
         "bosses": [
           {
             "name": "Nek'zali the Soulcoiler",
-            "completedCount": 4,
-            "lastKillTimestamp": 1791396721000
+            "completedCount": 5,
+            "lastKillTimestamp": 1796841452000
           },
           {
             "name": "Entombed Sentinels",
@@ -6795,8 +6795,8 @@
           },
           {
             "name": "The Coiled Altar",
-            "completedCount": 1,
-            "lastKillTimestamp": 1794164350000
+            "completedCount": 2,
+            "lastKillTimestamp": 1796851477000
           },
           {
             "name": "Ula'tek",
@@ -6946,8 +6946,8 @@
         "bosses": [
           {
             "name": "Nek'zali the Soulcoiler",
-            "completedCount": 4,
-            "lastKillTimestamp": 1791396721000
+            "completedCount": 5,
+            "lastKillTimestamp": 1796841452000
           },
           {
             "name": "Entombed Sentinels",
@@ -6976,8 +6976,8 @@
           },
           {
             "name": "The Coiled Altar",
-            "completedCount": 1,
-            "lastKillTimestamp": 1794164350000
+            "completedCount": 2,
+            "lastKillTimestamp": 1796851477000
           },
           {
             "name": "Ula'tek",
