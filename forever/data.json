@@ -10,12 +10,12 @@
   "professions": [
     {
       "name": "Leatherworking",
-      "skill": 208,
+      "skill": 225,
       "maxSkill": 300
     },
     {
       "name": "Skinning",
-      "skill": 283,
+      "skill": 285,
       "maxSkill": 300
     }
   ],
@@ -26,5 +26,5 @@
   "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/draekhorr-healstappen",
   "source": "Forever Raider.IO public character API",
   "blizzardSource": "Blizzard Forever profile API",
-  "updatedAt": "2026-12-10T22:35:56+00:00"
+  "updatedAt": "2026-12-11T15:00:05+00:00"
 }
