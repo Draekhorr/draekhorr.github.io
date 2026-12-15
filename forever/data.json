@@ -1,12 +1,12 @@
 {
   "name": "Draekhorr Healstappen",
-  "level": 57,
+  "level": 58,
   "class": "Shaman",
   "race": "Dwarf",
   "guild": "Glorified Paperweight",
   "honorableKills": 0,
   "makgoraKills": 0,
-  "talents": "12 / 27 / 9",
+  "talents": "13 / 27 / 9",
   "professions": [
     {
       "name": "Leatherworking",
@@ -26,5 +26,5 @@
   "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/draekhorr-healstappen",
   "source": "Forever Raider.IO public character API",
   "blizzardSource": "Blizzard Forever profile API",
-  "updatedAt": "2026-12-14T13:58:45+00:00"
+  "updatedAt": "2026-12-15T13:54:12+00:00"
 }
