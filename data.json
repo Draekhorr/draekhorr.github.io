@@ -352,7 +352,7 @@
   "wowprogress": {
     "profileUrl": null
   },
-  "updatedAt": "2026-12-20T16:46:21+00:00",
+  "updatedAt": "2026-12-20T21:02:47+00:00",
   "raidSourceUrl": "https://raider.io/characters/eu/draenor/Draekhorr?season=season-mn-2",
   "warcraftLogs": {
     "profileUrl": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr",
@@ -425,7 +425,7 @@
         "encounterId": 3492,
         "journalId": null,
         "iconUrl": "https://assets.rpglogs.com/img/warcraft/bosses/3492-icon.jpg?v=4",
-        "bestPercent": 68.1173,
+        "bestPercent": 68.11731707987067,
         "highestHps": 403000.57829019,
         "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
       },
@@ -523,7 +523,7 @@
             "encounterId": 3492,
             "journalId": null,
             "iconUrl": "https://assets.rpglogs.com/img/warcraft/bosses/3492-icon.jpg?v=4",
-            "bestPercent": 68.1173,
+            "bestPercent": 68.11731707987067,
             "highestHps": 403000.57829019,
             "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
           },
@@ -546,7 +546,7 @@
             "url": "https://www.warcraftlogs.com/character/eu/draenor/draekhorr"
           }
         ],
-        "archivedAt": "2026-12-20T16:46:16+00:00"
+        "archivedAt": "2026-12-20T21:02:41+00:00"
       },
       "wcl-zone-55": {
         "name": "Mythic+ Season 2",
@@ -2835,17 +2835,17 @@
     "level": 90,
     "class": "Shaman",
     "race": "Dwarf",
-    "itemLevel": 336,
-    "specialization": "Elemental",
+    "itemLevel": 335,
+    "specialization": "Restoration",
     "portraitUrl": "https://render.worldofwarcraft.com/eu/character/draenor/170/179339690-avatar.jpg",
     "lifetimeStatistics": {
-      "totalDeaths": 39689,
+      "totalDeaths": 39693,
       "raidDeaths": 7792,
       "dungeonDeaths": 4386,
       "fallingDeaths": 464
     }
   },
-  "characterMountCount": 797,
+  "characterMountCount": 798,
   "raidProgressionByExpansion": {
     "currentSeason": {
       "expansion": "Midnight",
@@ -4771,8 +4771,8 @@
                 },
                 {
                   "name": "Ula'tek",
-                  "completedCount": 1,
-                  "lastKillTimestamp": 1796584449000
+                  "completedCount": 2,
+                  "lastKillTimestamp": 1797794225000
                 }
               ]
             },
@@ -6814,8 +6814,8 @@
           },
           {
             "name": "Ula'tek",
-            "completedCount": 1,
-            "lastKillTimestamp": 1796584449000
+            "completedCount": 2,
+            "lastKillTimestamp": 1797794225000
           }
         ]
       },
@@ -6995,8 +6995,8 @@
           },
           {
             "name": "Ula'tek",
-            "completedCount": 1,
-            "lastKillTimestamp": 1796584449000
+            "completedCount": 2,
+            "lastKillTimestamp": 1797794225000
           }
         ]
       },
