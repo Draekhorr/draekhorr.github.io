@@ -6,7 +6,7 @@
   "guild": "Glorified Paperweight",
   "honorableKills": 0,
   "makgoraKills": 0,
-  "talents": "17 / 31 / 3",
+  "talents": "0 / 10 / 41",
   "professions": [
     {
       "name": "Leatherworking",
@@ -20,11 +20,11 @@
     }
   ],
   "itemLevel": 32,
-  "role": "Enhancement",
+  "role": "Restoration",
   "portraitUrl": "https://render.worldofwarcraft.com/forever-eu/character/110/11457902-avatar.jpg?alt=/wow/static/images/2d/avatar/3-0.jpg",
   "profileUrl": "https://forever.raider.io/characters/eu/normal/Draekhorr%20Healstappen",
   "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/draekhorr-healstappen",
   "source": "Forever Raider.IO public character API",
   "blizzardSource": "Blizzard Forever profile API",
-  "updatedAt": "2026-12-24T13:48:29+00:00"
+  "updatedAt": "2026-12-24T22:50:24+00:00"
 }
