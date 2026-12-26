@@ -34,6 +34,16 @@ def positive_number(value):
     return value if isinstance(value, (int, float)) and not isinstance(value, bool) and value > 0 else None
 
 
+def rio_equipped_item_level(profile):
+    """Return Raider.IO's explicitly equipped item level when gear was requested."""
+    if not isinstance(profile, dict):
+        return None
+    gear = profile.get('gear')
+    if not isinstance(gear, dict):
+        return None
+    return positive_number(gear.get('item_level_equipped'))
+
+
 def nonnegative_int(value):
     return value if isinstance(value, int) and not isinstance(value, bool) and value >= 0 else None
 
@@ -49,11 +59,11 @@ def read_existing():
 def fetch_rio(session):
     for key in ('realm', 'ruleset'):
         try:
-            response = session.get(RIO_API, params={'region': 'eu', key: 'normal', 'name': NAME}, timeout=20)
+            response = session.get(RIO_API, params={'region': 'eu', key: 'normal', 'name': NAME, 'fields': 'gear'}, timeout=20)
             print(f'DIAG FOREVER RIO status={response.status_code} lookup={key}')
             if response.status_code == 429:
                 time.sleep(min(30, max(1, int(response.headers.get('Retry-After', '5')))))
-                response = session.get(RIO_API, params={'region': 'eu', key: 'normal', 'name': NAME}, timeout=20)
+                response = session.get(RIO_API, params={'region': 'eu', key: 'normal', 'name': NAME, 'fields': 'gear'}, timeout=20)
             if response.ok:
                 data = response.json()
                 if isinstance(data, dict) and not data.get('error'):
@@ -274,7 +284,7 @@ def profession_entries(payload):
 def run():
     old = read_existing()
     session = requests.Session()
-    session.headers.update({'User-Agent': 'DraekhorrForeverShowcase/2.9.10 (public character profile)', 'Accept': 'application/json'})
+    session.headers.update({'User-Agent': 'DraekhorrForeverShowcase/2.9.11 (public character profile)', 'Accept': 'application/json'})
     rio = fetch_rio(session)
     blizzard = fetch_blizzard(session)
     profile = blizzard.get('profile', {})
@@ -298,7 +308,24 @@ def run():
     blizz_level = profile.get('level')
     if isinstance(blizz_level, int) and not isinstance(blizz_level, bool) and 1 <= blizz_level <= 100:
         level = blizz_level
-    ilvl = positive_number(profile.get('equipped_item_level')) or positive_number(profile.get('average_item_level'))
+    rio_gear = rio.get('gear') if isinstance(rio.get('gear'), dict) else {}
+    rio_gear_ilvl = rio_equipped_item_level(rio)
+    rio_total_ilvl = positive_number(rio_gear.get('item_level_total'))
+    blizzard_equipped_ilvl = positive_number(profile.get('equipped_item_level'))
+    blizzard_average_ilvl = positive_number(profile.get('average_item_level'))
+    print(
+        'DIAG FOREVER item-level sources '
+        f'rio_gear_equipped={rio_gear_ilvl} '
+        f'rio_gear_total={rio_total_ilvl} '
+        f'blizzard_equipped={blizzard_equipped_ilvl} '
+        f'blizzard_average={blizzard_average_ilvl}'
+    )
+    # Prefer Raider.IO's explicit equipped item level (the value shown on its
+    # Gear panel), then preserve older flat RIO fields, then Blizzard values.
+    rio_flat_ilvl = next((positive_number(rio.get(k)) for k in
+                          ('item_level', 'itemLevel', 'equipped_item_level')
+                          if positive_number(rio.get(k)) is not None), None)
+    ilvl = rio_gear_ilvl or rio_flat_ilvl or blizzard_equipped_ilvl or blizzard_average_ilvl
     spec = blizzard.get('specializations')
     talents = talent_distribution(spec, level)
     professions = profession_entries(blizzard.get('professions'))
@@ -314,7 +341,7 @@ def run():
         'makgoraKills': nonnegative_int(rio.get('makgora_kills')),
         'talents': talents,
         'professions': professions,
-        'itemLevel': ilvl or next((positive_number(rio.get(k)) for k in ('item_level', 'itemLevel', 'equipped_item_level') if positive_number(rio.get(k)) is not None), None),
+        'itemLevel': ilvl,
         'role': dominant_specialization(talents) if talents is not None else None,
         'portraitUrl': media,
         'profileUrl': RIO_PROFILE,
