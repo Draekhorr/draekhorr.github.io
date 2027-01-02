@@ -2,21 +2,21 @@
   "services": {
     "raiderio": {
       "consecutiveFailures": 0,
-      "lastSuccess": "2027-01-01T23:14:04+00:00",
+      "lastSuccess": "2027-01-02T04:44:53+00:00",
       "status": "healthy",
-      "lastChecked": "2027-01-01T23:14:04+00:00"
+      "lastChecked": "2027-01-02T04:44:53+00:00"
     },
     "warcraftLogs": {
       "consecutiveFailures": 0,
-      "lastSuccess": "2027-01-01T23:14:04+00:00",
+      "lastSuccess": "2027-01-02T04:44:53+00:00",
       "status": "healthy",
-      "lastChecked": "2027-01-01T23:14:04+00:00"
+      "lastChecked": "2027-01-02T04:44:53+00:00"
     },
     "blizzard": {
       "consecutiveFailures": 0,
-      "lastSuccess": "2027-01-01T23:14:04+00:00",
+      "lastSuccess": "2027-01-02T04:44:53+00:00",
       "status": "healthy",
-      "lastChecked": "2027-01-01T23:14:04+00:00"
+      "lastChecked": "2027-01-02T04:44:53+00:00"
     }
   },
   "incidents": [
@@ -28,5 +28,5 @@
       "reason": "No successful full sync for three consecutive scheduled runs"
     }
   ],
-  "lastCheck": "2027-01-01T23:14:04+00:00"
+  "lastCheck": "2027-01-02T04:44:53+00:00"
 }
